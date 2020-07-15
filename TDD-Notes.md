@@ -12,6 +12,9 @@ RITE
 
 ## Unit Tests
 Test very specific, low-level functionality
+Cover a representative range of inputs
+- If you can break your production code without breaking your tests, the tests aren't thorough enough
+
 
 ## Integration Tests
 Ensure individual pieces work together c
