@@ -10,6 +10,13 @@ RITE
 4. Explicit
 - Nothing hidden
 
+## Unit Tests
+Test very specific, low-level functionality
 
+## Integration Tests
+Ensure individual pieces work together c
+
+## End-to-End
+Ensure entire app works from user's perspective
 
 https://www.linkedin.com/learning/javascript-test-driven-development-es6
