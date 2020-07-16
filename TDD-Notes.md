@@ -1,3 +1,14 @@
+# Step-by-step
+- Write failing test
+- Update function/method just enough to make test pass (don't optimize right away)
+
+- Write new failing test
+- Improve func/method (or create new one)
+
+- Refactor: make the code better
+- Re-run previous tests to make sure the refactor didn't break anything
+
+
 # Effective Tests
 ## R.I.T.E.
 ### Readable
