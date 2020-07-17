@@ -1,5 +1,7 @@
 # Step-by-step
 - Write failing test
+* define function in test, not beforehand in prod code
+
 - Update function/method just enough to make test pass (don't optimize right away)
 
 - Write new failing test
