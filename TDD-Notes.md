@@ -1,14 +1,16 @@
 # Step-by-step
-- Write failing test
+Write failing test
 * define function in test, not beforehand in prod code
 
-- Update function/method just enough to make test pass (don't optimize right away)
+Update function/method just enough to make test pass (don't optimize right away)
 
-- Write new failing test
-- Improve func/method (or create new one)
+Write new failing test
 
-- Refactor: make the code better
-- Re-run previous tests to make sure the refactor didn't break anything
+Improve func/method (or create new one)
+
+Refactor: make the code better
+
+Re-run previous tests to make sure the refactor didn't break anything
 
 
 # Effective Tests
