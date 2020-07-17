@@ -1,4 +1,6 @@
 # Step-by-step
+**Red --> Green --> Refactor**
+
 Write failing test
 * define function in test, not beforehand in prod code
 
@@ -32,8 +34,25 @@ Re-run previous tests to make sure the refactor didn't break anything
 
 
 ## Integration Tests
-- Ensure individual pieces work together
+Ensure individual pieces work together
 
+### Analogies
+Pipe analogy
+- unit tests ensure that each individual pipe works (doesn't leak, rust, etc)
+- integration tests ensure network of pipes fits together and doesn't break the system
+
+App analogy
+- unit tests ensure front end works
+- other unit tests ensure back end works
+- integration tests ensure entire app works -- that nothing breaks when sending data from front-backend
+
+### Test Doubles
+Fake versions of operations/services
+- operate quickly
+
+Types: Mocks, stubs
+
+----
 ## End-to-End
 - Ensure entire app works from user's perspective
 
