@@ -46,11 +46,34 @@ App analogy
 - other unit tests ensure back end works
 - integration tests ensure entire app works -- that nothing breaks when sending data from front-backend
 
+### Two Categories of Integration Tests
+1. Single-service 
+- Test a single piece, or "service," of app end-to-end, independent of other pieces (database, server, frontend)
+- Susceptible to outside change
+
+2. Boundary
+- Test the communication between app pieces (database <--> server <--> frontend)
+- Don't use test doubles for these
+- Slower to execute (but fewer of them)
+
 ### Test Doubles
 Fake versions of operations/services
 - operate quickly
 
+
+Don't use test doubles as a band-aid for bad code. 
+
+Most frequent misuse of test doubles:
+- avoiding setup
+- "Don't mock what you don't own" -- doesn't usually make sense to mock 3rd party API
+- Never use test doubles in unit tests. Instead, make them less tightly-coupled
+
 Types: Mocks, stubs
+
+### Libraries
+
+Sinon.js - test doubles (mocks, stubs, etc)
+Supertest - node servers (integration tests without starting up node server)
 
 ----
 ## End-to-End
