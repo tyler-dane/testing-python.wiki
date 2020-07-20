@@ -73,6 +73,7 @@ Types: Mocks, stubs
 ### Libraries
 
 Sinon.js - test doubles (mocks, stubs, etc)
+
 Supertest - node servers (integration tests without starting up node server)
 
 ----
